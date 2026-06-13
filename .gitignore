@@ -1,0 +1,12 @@
+# Temporary Python scripts
+*.py
+__pycache__/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

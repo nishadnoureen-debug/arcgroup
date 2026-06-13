@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARC Group - Multi-Disciplinary Corporate Portal</title>
+    <meta name="description" content="ARC Group is a leading conglomerate in the UAE, providing world-class manpower supply, technical services, and premium visual production.">
+    <link rel="icon" href="arcglobal/favicon.svg" type="image/svg+xml">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Gradient Grids -->
+    <div class="bg-grid-glow"></div>
+
+    <!-- Header / Nav -->
+    <header>
+        <div class="container navbar">
+            <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+                <div class="logo-img-wrapper">
+                    <img src="logo.png" alt="ARC Group Logo" class="logo-img">
+                </div>
+                <span class="logo-text">ARC<span>GROUP</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#divisions" class="nav-link">Divisions</a>
+                <a href="#stats" class="nav-link">Group Overview</a>
+                <a href="#contact" class="btn-contact">Contact Headquarters</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-tag">CONGLOMERATE PORTAL</div>
+            <h1 class="hero-title">Shaping UAE's Future Across Industry & Creativity</h1>
+            <p class="hero-subtitle">From large-scale workforce mobilization and engineering contracting to cinematic visual production, ARC Group drives excellence across every sector.</p>
+            <div class="hero-actions">
+                <a href="#divisions" class="btn-primary">Explore Divisions</a>
+                <a href="#stats" class="btn-secondary">Group Overview</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divisions Section -->
+    <section id="divisions" class="divisions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Business Verticals</h2>
+                <p class="section-subtitle">ARC Group manages independent market leaders, combining heavy industrial capacity with high-end creative agency workflows.</p>
+            </div>
+            
+            <div class="divisions-grid">
+                <!-- Division 1: Arc Manpower -->
+                <div class="division-card glass-panel" onclick="location.href='arcglobal/index.html'">
+                    <div class="card-glow" style="background: radial-gradient(circle, rgba(56,108,152,0.15) 0%, transparent 70%);"></div>
+                    <div class="div-badge">WORKFORCE SOLUTION</div>
+                    <div class="div-header">
+                        <img src="arcglobal/logo.png" alt="Arc Manpower" class="div-logo">
+                        <h3>ARC Manpower</h3>
+                    </div>
+                    <p class="div-desc">ISO 9001, 14001, 45001 certified leader in human resource outsourcing. Mobilizing over 12,000 active staff for civil construction, oil & gas, facilities, and MEP projects across the Gulf region.</p>
+                    <ul class="div-features">
+                        <li>✦ MoHRE & WPS Compliant</li>
+                        <li>✦ Heavy Industrial & Technical Grades</li>
+                        <li>✦ Corporate Labor Camp Accommodations</li>
+                    </ul>
+                    <a href="arcglobal/index.html" class="div-link">
+                        Launch Website 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- Division 2: SnapNow -->
+                <div class="division-card glass-panel" onclick="location.href='snapnow/index.html'">
+                    <div class="card-glow" style="background: radial-gradient(circle, rgba(230,126,34,0.15) 0%, transparent 70%);"></div>
+                    <div class="div-badge">CREATIVE PRODUCTION</div>
+                    <div class="div-header">
+                        <img src="snapnow/assets/logo_white.png" alt="SnapNow" class="div-logo" style="filter: brightness(100%);">
+                        <h3>SnapNow Media</h3>
+                    </div>
+                    <p class="div-desc">A premium media and visual production house. Specializing in cinematic commercial videography, high-end photography, drone surveying, and immersive storytelling campaigns for corporate projects.</p>
+                    <ul class="div-features">
+                        <li>✦ High-End Cinematic Productions</li>
+                        <li>✦ Corporate & Event Photography</li>
+                        <li>✦ Certified Drone & Aerial Mapping</li>
+                    </ul>
+                    <a href="snapnow/index.html" class="div-link" style="color: #e67e22;">
+                        Launch Website 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- Division 3: Arc Technical Services -->
+                <div class="division-card glass-panel">
+                    <div class="card-glow" style="background: radial-gradient(circle, rgba(46,204,113,0.15) 0%, transparent 70%);"></div>
+                    <div class="div-badge">ENGINEERING & MEP</div>
+                    <div class="div-header">
+                        <div class="div-logo-fallback">⚙</div>
+                        <h3>ARC Technical Services</h3>
+                    </div>
+                    <p class="div-desc">Specialized contracting division executing high-profile MEP, civil construction, and facility maintenance works. Providing full-scale installations and structural engineering validations.</p>
+                    <ul class="div-features">
+                        <li>✦ Integrated Facility Management</li>
+                        <li>✦ High-Voltage MEP & Duct Installations</li>
+                        <li>✦ BIM & Clash Coordination Drafting</li>
+                    </ul>
+                    <span class="div-status">Internal Operations</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Overview Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="glass-panel stats-wrapper">
+                <div class="stats-header">
+                    <h2>ARC Group in Numbers</h2>
+                    <p>Aggregated operational indicators across our multiple business sectors in the GCC.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-num">12K+</div>
+                        <div class="stat-label">Active Deployed Workforce</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">250+</div>
+                        <div class="stat-label">Industrial Projects Handled</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">3+</div>
+                        <div class="stat-label">Independent Brands</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">98%</div>
+                        <div class="stat-label">Client Retention Index</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Headquarters Form -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Group Headquarters</h2>
+                    <p>Have a corporate inquiry, partnership request, or require high-volume contracting? Get in touch with our corporate relations panel directly.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="icon">✉</span>
+                            <div>
+                                <h4>Official Inquiries</h4>
+                                <p>info@arcgroup.ae</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">☎</span>
+                            <div>
+                                <h4>Phone Hotline</h4>
+                                <p>+971 6 532 3731</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Sharjah Office</h4>
+                                <p>14th Floor, Damas Burj 2000, Rolla, Sharjah, UAE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form glass-panel">
+                    <h3>Send a Corporate Message</h3>
+                    <form id="hqForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Business Email</label>
+                            <input type="email" id="email" required placeholder="name@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message Details</label>
+                            <textarea id="message" rows="4" required placeholder="Describe your corporate inquiry..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Dispatch Message</button>
+                    </form>
+                    <div id="formFeedback" class="form-feedback hidden">Message successfully logged and routed to executive committee.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 ARC Group Corporate UAE. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#divisions">Divisions</a>
+                <a href="#stats">Overview</a>
+                <a href="#contact">HQ Inquiries</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('hqForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const feedback = document.getElementById('formFeedback');
+            btn.textContent = 'Routing...';
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.textContent = 'Message Dispatched';
+                feedback.classList.remove('hidden');
+                this.reset();
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
